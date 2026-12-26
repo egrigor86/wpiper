@@ -14,6 +14,14 @@ on plain Windows: no WSL, no C compiler, no Docker.
   "no worries" sounds, flat TRAP in *dance* and *sample*, and so on). Use it to train voices with an
   Australian accent.
 
+## Try it in your browser
+
+[**wpiper in your browser**](https://huggingface.co/spaces/Egrigor/wpiper-in-browser) is a Hugging Face
+Space that runs Piper voices on your own CPU (WebAssembly) or GPU (WebGPU), with nothing to install. It
+uses the same espeak-ng revision and Australian English data as wpiper, and its output matches wpiper's.
+Type text to hear it, or turn a `.txt`/`.md` book into MP3 or WAV audiobook chapters.
+For full multi-threaded CPU speed, use the [direct link](https://egrigor-wpiper-in-browser.static.hf.space).
+
 ## Pretrained voice
 
 A ready-made English voice with an Australian accent, **Christopher**, is on Hugging Face:
