@@ -1,0 +1,352 @@
+// ===================================================================
+// Australian English (en-au) pronunciations
+//
+// Every entry is conditional on ?9, which only the en-AU voice turns
+// on (dictrules 9), so other English voices are unaffected.
+// Vowels are realised by the en-au phoneme table (ph_english_au), e.g.
+// [oU] -> [ɐʉ], [eI] -> [æɪ], [A:] -> [ɐː], [u:] -> [ʉː].
+// ===================================================================
+
+
+// --- Letter names --------------------------------------------------
+?9 h		heItS			// "haitch"
+?9 _h		heItS
+
+
+// --- Words that differ from both RP and General American -----------
+?9 data		d'A:t@
+?9 yoghurt		j'oUg@t
+?9 yogurt		j'oUg@t
+?9 yoghurts		j'oUg@ts
+?9 pasta		p'ast@
+?9 vitamin		v'aIt@mIn
+?9 vitamins		v'aIt@mInz
+?9 foyer		f'OI@
+?9 garage		g'arA:Z
+?9 kilometre		kIl'0m@t@
+?9 kilometres		kIl'0m@t@z
+?9 kilometer		kIl'0m@t@
+?9 kilometers		kIl'0m@t@z
+?9 megan		m'i:g@n
+?9 mazda		m'azd@
+?9 hyundai		h'aI@ndeI
+?9 nissan		n'Is@n
+?9 adidas		'adIdas
+?9 yeah		j'e@
+?9 nah		n'A:
+?9 graph		gr'af
+?9 graphs		gr'afs
+?9 trans		tr'anz
+
+
+// --- Yod-coalescence: Tuesday = "Chooseday", dune = "June" ---------
+?9 tuesday		tS'u:zdeI
+?9 tuesdays		tS'u:zdeIz
+?9 tune		tS'u:n
+?9 tunes		tS'u:nz
+?9 tuna		tS'u:n@
+?9 tube		tS'u:b
+?9 tubes		tS'u:bz
+?9 tutor		tS'u:t@
+?9 tutors		tS'u:t@z
+?9 tulip		tS'u:lIp
+?9 tumour		tS'u:m@
+?9 tumor		tS'u:m@
+?9 tuition		tSu:'IS@n
+?9 student		stS'u:d@nt
+?9 students		stS'u:d@nts
+?9 studio		stS'u:dioU
+?9 stupid		stS'u:pId
+?9 opportunity		,0p@tS'u:n@ti
+?9 attitude		'atItS,u:d
+?9 duty		dZ'u:ti
+?9 duties		dZ'u:tiz
+?9 due		dZ'u:
+?9 dune		dZ'u:n
+?9 dunes		dZ'u:nz
+?9 duke		dZ'u:k
+?9 during		dZ'u:rIN
+?9 dual		dZ'u:@l
+?9 produce		pr@dZ'u:s
+?9 produced		pr@dZ'u:st
+?9 reduce		r@dZ'u:s
+?9 reduced		r@dZ'u:st
+?9 introduce		,Intr@dZ'u:s
+?9 introduced		,Intr@dZ'u:st
+?9 assume		@S'u:m
+?9 assumed		@S'u:md
+?9 resume		r@Z'u:m
+
+
+// --- Cities, towns and suburbs -------------------------------------
+?9 australia		@str'eIlj@
+?9 australian		@str'eIlj@n
+?9 australians		@str'eIlj@nz
+?9 aussie		'0zi
+?9 aussies		'0ziz
+?9 strine		str'aIn
+?9 melbourne		m'Elb@n
+?9 brisbane		br'Izb@n
+?9 canberra		k'anbr@
+?9 cairns		k'anz
+?9 adelaide		'ad@leId
+?9 hobart		h'oUbA:t
+?9 darwin		d'A:wIn
+?9 geelong		dZ@l'0N
+?9 launceston		l'0ns@st@n
+?9 newcastle		nj'u:k,as@l
+?9 castlemaine		k'as@lmeIn
+?9 coogee		k'UdZi
+?9 bondi		b'0ndaI
+?9 balmain		b,alm'eIn
+?9 prahran		pr'an
+?9 gloucester		gl'0st@
+?9 warwick		w'0rIk
+?9 derby		d'3:bi
+?9 mackay		m@k'aI
+?9 cronulla		kr@n'Vl@
+?9 maroubra		m@r'u:br@
+?9 parramatta		p,ar@m'at@
+?9 woolloomooloo		w,Ul@m@l'u:
+?9 kirribilli		k,Irib'Ili
+?9 wollongong		w'Ul@N,g0N
+?9 toowoomba		t@w'Umb@
+?9 toowong		t@w'0N
+?9 maroochydore		m@r'u:tSid,O@
+?9 mooloolaba		m,u:l@l'A:b@
+?9 noosa		n'u:s@
+?9 gympie		g'Impi
+?9 bundaberg		b'Vnd@b3:g
+?9 yeppoon		jIp'u:n
+?9 ballarat		b'al@rat
+?9 bendigo		b'EndIgoU
+?9 echuca		@tS'u:k@
+?9 mildura		mIldj'U@r@
+?9 warrnambool		w'0n@mbu:l
+?9 werribee		w'Erib,i:
+?9 dandenong		d'and@n0N
+?9 footscray		f'UtskreI
+?9 frankston		fr'aNkst@n
+?9 wagga		w'0g@
+?9 albury		'O:lbri
+?9 ballina		b'al@n@
+?9 lismore		l'IzmO@
+?9 moree		m@r'i:
+?9 dubbo		d'VboU
+?9 narrabri		n'ar@braI
+?9 goondiwindi		g,u:ndiw'Indi
+?9 mullumbimby		m,Vl@mb'Imbi
+?9 nimbin		n'Imbin
+?9 kosciuszko		k,0zi'0skoU
+?9 kosciusko		k,0zi'0skoU
+?9 murrumbidgee		m,Vr@mb'IdZi
+?9 wodonga		w@d'0Ng@
+?9 ulladulla		,Vl@d'Vl@
+?9 fremantle		fr'i:mant@l
+?9 mandurah		m'and@r@
+?9 joondalup		dZ'u:nd@lVp
+?9 kalgoorlie		kalg'U@li
+?9 busselton		b'Vs@lt@n
+?9 esperance		'Esp@r@ns
+?9 broome		br'u:m
+?9 karratha		k@r'A:T@
+?9 glenelg		gl@n'Elg
+?9 whyalla		waI'al@
+?9 ceduna		s@d'u:n@
+?9 coober		k'u:b@
+?9 pedy		p'i:di
+?9 huon		hj'u:0n
+?9 uluru		'u:l@ru:
+?9 tjuta		tS'Ut@
+?9 kakadu		k'ak@d,u:
+?9 ngunnawal		n'Vn@w0l
+
+
+// --- Native animals and plants -------------------------------------
+?9 kangaroo		k,aNg@r'u:
+?9 kangaroos		k,aNg@r'u:z
+?9 roo		r'u:
+?9 koala		k@w'A:l@
+?9 koalas		k@w'A:l@z
+?9 wallaby		w'0l@bi
+?9 wallabies		w'0l@biz
+?9 wombat		w'0mbat
+?9 wombats		w'0mbats
+?9 dingo		d'INgoU
+?9 quokka		kw'0k@
+?9 quoll		kw'0l
+?9 numbat		n'Vmbat
+?9 bilby		b'Ilbi
+?9 echidna		@k'Idn@
+?9 platypus		pl'at@p@s
+?9 kookaburra		k'Uk@b,Vr@
+?9 kookaburras		k'Uk@b,Vr@z
+?9 galah		g@l'A:
+?9 budgerigar		b'VdZ@rig,A:
+?9 budgie		b'VdZi
+?9 brolga		br'0lg@
+?9 corella		k@r'El@
+?9 lorikeet		l'0r@ki:t
+?9 cassowary		k'as@w,e@ri
+?9 goanna		goU'an@
+?9 yabby		j'abi
+?9 yabbies		j'abiz
+?9 barramundi		b,ar@m'Vndi
+?9 dugong		d'u:g0N
+?9 brumby		br'Vmbi
+?9 billabong		b'Il@b0N
+?9 didgeridoo		d,IdZ@rid'u:
+?9 boomerang		b'u:m@raN
+?9 woomera		w'u:m@r@
+?9 coolabah		k'u:l@bA:
+?9 coolibah		k'u:l@bA:
+?9 waratah		w'0r@tA:
+?9 mallee		m'ali
+?9 jarrah		dZ'ar@
+?9 mulga		m'Vlg@
+?9 bunyip		b'VnjIp
+?9 corroboree		k@r'0b@ri
+?9 gunyah		g'Vnj@
+?9 humpy		h'Vmpi
+
+
+// --- Slang -----------------------------------------------------------
+?9 g'day		g@d'eI
+?9 gday		g@d'eI
+?9 arvo		'A:voU
+?9 avo		'avoU
+?9 avos		'avoUz
+?9 servo		s'3:voU
+?9 bottle-o		b'0t@loU
+?9 bottlo		b'0t@loU
+?9 ute		j'u:t
+?9 utes		j'u:ts
+?9 brekkie		br'Eki
+?9 brekky		br'Eki
+?9 chook		tS'Uk
+?9 chooks		tS'Uks
+?9 dunny		d'Vni
+?9 esky		'Eski
+?9 footy		f'Uti
+?9 dinkum		d'INk@m
+?9 bogan		b'oUg@n
+?9 bogans		b'oUg@nz
+?9 bonza		b'0nz@
+?9 bonzer		b'0nz@
+?9 cobber		k'0b@
+?9 drongo		dr'0NgoU
+?9 dag		d'ag
+?9 daggy		d'agi
+?9 doona		d'u:n@
+?9 durry		d'Vri
+?9 grouse		gr'aUs
+?9 hoon		h'u:n
+?9 hoons		h'u:nz
+?9 larrikin		l'arIkIn
+?9 maccas		m'ak@z
+?9 macca's		m'ak@z
+?9 ocker		'0k@
+?9 pash		p'aS
+?9 povo		p'0voU
+?9 rego		r'EdZoU
+?9 sanga		s'aNg@
+?9 sanger		s'aN@
+?9 sheila		S'i:l@
+?9 smoko		sm'oUkoU
+?9 stubby		st'Vbi
+?9 stubbies		st'Vbiz
+?9 tradie		tr'eIdi
+?9 tradies		tr'eIdiz
+?9 trackie		tr'aki
+?9 trackies		tr'akiz
+?9 dacks		d'aks
+?9 daks		d'aks
+?9 strewth		str'u:T
+?9 struth		str'u:T
+?9 crikey		kr'aIki
+?9 ripper		r'Ip@
+?9 sickie		s'Iki
+?9 spewin		sp'ju:In
+?9 spewing		sp'ju:IN
+?9 woolies		w'Uliz
+?9 woolworths		w'Ulw3:Ts
+?9 bunnings		b'VnINz
+?9 centrelink		s'Ent@lINk
+?9 rellies		r'Eliz
+?9 barbie		b'A:bi
+?9 barbies		b'A:biz
+?9 snag		sn'ag
+?9 snags		sn'agz
+?9 vegemite		v'EdZ@maIt
+?9 pav		p'av
+?9 pavlova		pavl'oUv@
+?9 lamington		l'amINt@n
+?9 lamingtons		l'amINt@nz
+?9 anzac		'anzak
+?9 anzacs		'anzaks
+?9 akubra		@k'u:br@
+?9 holden		h'oUld@n
+?9 ambo		'amboU
+?9 ambos		'amboUz
+?9 journo		dZ'3:noU
+?9 muso		mj'u:zoU
+?9 garbo		g'A:boU
+?9 postie		p'oUsti
+?9 firie		f'aI@ri
+?9 firies		f'aI@riz
+?9 sparky		sp'A:ki
+?9 chippie		tS'Ipi
+?9 truckie		tr'Vki
+?9 truckies		tr'Vkiz
+?9 wharfie		w'O:fi
+?9 salvos		s'alvoUz
+?9 defo		d'EfoU
+?9 devo		d'EvoU
+?9 sunnies		s'Vniz
+?9 cozzie		k'0zi
+?9 cozzies		k'0ziz
+?9 cossie		k'0zi
+?9 togs		t'0gz
+?9 boardies		b'O:diz
+?9 bikkie		b'Iki
+?9 bikkies		b'Ikiz
+?9 ciggie		s'Igi
+?9 lollies		l'0liz
+?9 mozzie		m'0zi
+?9 mozzies		m'0ziz
+?9 prezzie		pr'Ezi
+?9 uni		j'u:ni
+?9 coldie		k'oUldi
+?9 tinnie		t'Ini
+?9 tinny		t'Ini
+?9 schooner		sk'u:n@
+?9 middy		m'Idi
+?9 pokies		p'oUkiz
+?9 rort		r'O:t
+?9 dob		d'0b
+?9 whinge		w'IndZ
+?9 jackaroo		dZ,ak@r'u:
+?9 jillaroo		dZ,Il@r'u:
+?9 yakka		j'ak@
+?9 oi		'OI
+
+
+// --- "live" the verb (lIv) where espeak would guess the adjective ---
+// espeak only picks the verb after $verbf words (I, you, to, will...),
+// so cover common subjects/contexts that lack that flag.
+?9 (all live)		'O:l||l'Iv
+?9 (who live)		hu:||l'Iv
+?9 (that live)		Dat||l'Iv
+?9 (people live)	p'i:p@l||l'Iv
+?9 (still live)		st'Il||l'Iv
+?9 (let live)		lEt||l'Iv
+?9 (live and let live)	l'Iv||and||l'Et||l'Iv
+?9 (live near)		l'Iv||n'i@3
+?9 (live with)		l'Iv||wID
+?9 (live there)		l'Iv||De@
+?9 (live here)		l'Iv||h'i@3
+?9 (live together)	l'Iv||t@g'ED@
+?9 (live without)	l'Iv||wID'aUt
+?9 (live forever)	l'Iv||f@r'Ev@
+?9 (live long)		l'Iv||l'0N
+?9 (long live)		l'0N||l'Iv
