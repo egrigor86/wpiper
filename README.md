@@ -24,15 +24,16 @@ For full multi-threaded CPU speed, use the [direct link](https://egrigor-wpiper-
 
 ## Pretrained voice
 
-A ready-made English voice with an Australian accent, **Christopher**, is on Hugging Face:
-[Egrigor/wpiper-christopher](https://huggingface.co/Egrigor/wpiper-christopher). It has
-the ONNX voice plus the full training checkpoint, which makes a good base for fine-tuning your own voice.
-Download `christopher.onnx` and `christopher.onnx.json` into `voices\` to follow the examples below.
-Any other Piper voice works too.
+A ready-made Australian English voice, **Christopher AU**, is on Hugging Face:
+[Egrigor/wpiper-christopher-au](https://huggingface.co/Egrigor/wpiper-christopher-au). It was trained
+from scratch with wpiper for 2000 epochs on 33 hours of audio, using the `en-au` phonemizer described
+below. The repo has the ONNX voice, the full epoch-2000 training checkpoint (a good base for fine-tuning
+your own voice), samples from across training, and a training report.
+Download `christopher_au.onnx` and `christopher_au.onnx.json` into `voices\` to follow the examples
+below. Any other Piper voice works too.
 
-The Christopher voice was trained on Australian English audio, but with **en-US** phonemes, because
-the `en-au` phonemizer described below was added after it was trained. It still sounds fully
-Australian, because the accent comes from the audio. Its config's `espeak.voice` correctly stays on `en-us`.
+The earlier [Egrigor/wpiper-christopher](https://huggingface.co/Egrigor/wpiper-christopher) voice
+(epoch 250, Australian audio with en-US phonemes) is still available, but Christopher AU replaces it.
 
 ## Requirements
 
@@ -69,7 +70,7 @@ pip install .[server]         # + FastAPI server
 
 ```
 wpiper_venv\Scripts\activate
-python -m wpiper.synthesize --model voices\christopher.onnx --text "Hello there, how are you going?" --out hello.wav
+python -m wpiper.synthesize --model voices\christopher_au.onnx --text "Hello there, how are you going?" --out hello.wav
 ```
 
 ### Run the server and the audiobook maker
@@ -84,7 +85,7 @@ start_server.bat
 
 ```
 curl -X POST http://127.0.0.1:8035/v1/audio/speech -H "Content-Type: application/json" ^
-     -d "{\"input\": \"Hello there.\", \"voice\": \"christopher\", \"response_format\": \"wav\"}" -o out.wav
+     -d "{\"input\": \"Hello there.\", \"voice\": \"christopher_au\", \"response_format\": \"wav\"}" -o out.wav
 ```
 
 Server settings are environment variables:
@@ -103,7 +104,7 @@ Server settings are environment variables:
 ### Make an audiobook from the command line
 
 ```
-python -m wpiper.audiobook book.txt --voice voices\christopher.onnx --out out\mybook --format mp3,m4b --title "My Book"
+python -m wpiper.audiobook book.txt --voice voices\christopher_au.onnx --out out\mybook --format mp3,m4b --title "My Book"
 ```
 
 Chapters come from heading lines (`Chapter 1`, `# Title`, `I`, `II`, ...) or from one file per chapter
@@ -119,14 +120,15 @@ walks you through import, clean-up, prepare, train, preview and export. The same
 ```
 python -m wpiper.prepare_big --csv mydata\metadata.csv --out data\myvoice
 python -m wpiper.make_split  --data data\myvoice
-python -m wpiper.train       --data data\myvoice --out runs\myvoice --init-from christopher-epoch250.ckpt --precision bf16
+python -m wpiper.train       --data data\myvoice --out runs\myvoice --init-from christopher_au-epoch2000.ckpt --precision bf16
 python -m wpiper.export_onnx --checkpoint runs\myvoice\last.ckpt --config data\myvoice\config.json --output voices\myvoice.onnx
 ```
 
 `metadata.csv` is `relative\path.wav|transcript` per line. `--init-from` fine-tunes from the
-Christopher checkpoint, which needs far less data and time than training from scratch. Leave it out
-to train from scratch. Add `--espeak-voice en-au --language en_AU` to `prepare_big` for an
-Australian voice.
+Christopher AU checkpoint, which needs far less data and time than training from scratch. Leave it out
+to train from scratch. Christopher AU was trained with en-AU phonemes, so add
+`--espeak-voice en-au --language en_AU` to `prepare_big` to match it. A dataset with another accent
+still works: the voice keeps the accent of its own audio.
 
 All the options are in [CLI_COMMANDS.md](CLI_COMMANDS.md). How the Windows port works is in
 [docs/WINDOWS_PORT.md](docs/WINDOWS_PORT.md).
@@ -137,9 +139,9 @@ Pick **English (Australia)** in the trainer, or pass `--espeak-voice en-au --lan
 `prepare_big`. The voice's `.onnx.json` then records `"espeak": {"voice": "en-au"}`, and synthesis and
 the audiobook maker phonemize with the Australian rules automatically.
 
-The phoneme symbols are the same set Piper already uses, so en-AU datasets can fine-tune from an
-English base checkpoint such as Christopher's (already Australian-sounding, though phonemized as
-en-US). `samples_au.txt` has test sentences. The espeak-ng source changes behind
+The phoneme symbols are the same set Piper already uses, so en-AU datasets can fine-tune from any
+English base checkpoint. [Christopher AU](https://huggingface.co/Egrigor/wpiper-christopher-au) is a
+base trained natively on en-AU phonemes. `samples_au.txt` has test sentences. The espeak-ng source changes behind
 the voice (and how to rebuild the data) are in [espeak-ng-en-au/](espeak-ng-en-au/README.md).
 
 ## Other tools
